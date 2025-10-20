@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hak Pilih</title>
+</head>
+<body>
+  <h1>
+    <script>
+    let peserta = parseInt(prompt("How many people"));
+      document.write("<table border='1' cellspacing='0' cellpadding='5'>");
+      document.write("<tr><th>No.</th><th>Nama</th><th>Umur</th><th>Nikah/Kawin</th><th>Hasil</th></tr>");
+
+    for (let i = 1; i <= peserta; i++) {
+    let nama = prompt("What is your name? Person Number " + i);
+    let umur = parseInt(prompt("How old are you? Numbers only"));
+    let status = prompt("Are you Married? yes/no");
+    
+    let hasil;
+
+      if (umur >= 17 || status === "yes") {
+  hasil = (nama + " memiliki hak pilih");
+} else {
+  hasil = (nama + " tidak memiliki hak pilih");
+}
+
+      document.write("<tr>");
+      document.write("<td>" + i + "</td>");
+      document.write("<td>" + nama + "</td>");
+      document.write("<td>" + umur + "</td>");
+      document.write("<td>" + status + "</td>");
+      document.write("<td>" + hasil + "</td>");
+      document.write("</tr>");
+    }
+
+      document.write("</table>");
+    </script>
+  </h1>
+</body>
+</html>
